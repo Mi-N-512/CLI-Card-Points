@@ -1,0 +1,14 @@
+Card0;Dark,Shade,Support;7;6;5;6;
+Card1;Light,Warden,Human,Tank;7;7;6;7;
+Card2;Light,Sprite,Attacker;6;5;3;0;
+Card3;Dark,Human,Shade,Dominion,Attacker;7;7;7;0;
+Card4;Dark,Dominion,Attacker;5;4;0;2;
+Card5;Light,Outlaw,Attacker;7;7;7;6;
+Card6;Light,Attacker,Outlaw;7;7;7;7;
+Card7;Dark,Human,Iron Order,Attacker;7;7;5;6;
+Card8;Light,Attacker,Vanguard,Human;7;7;7;7;
+Card9;Dark,Iron Order,Support,Human;7;4;4;0;
+Card10;Light,Tank,Vanguard,Human;7;4;7;0;
+Card11;Dark,Rogue,Attacker;6;5;3;4;
+Card12;Dark,Rogue,Tank;5;4;2;3;
+Card13;Light,Rogue,Tank;7;4;2;4;
